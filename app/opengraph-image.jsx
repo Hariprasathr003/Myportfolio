@@ -4,7 +4,7 @@ import profile from '@/data/profile.json'
 
 export const runtime = 'edge'
 
-export const alt = 'R. Hariprasath | Full Stack Developer'
+export const alt = 'Hariprasath R | Full Stack Developer'
 
 export const size = {
   width: 1200,
@@ -121,7 +121,7 @@ export default function Image() {
               marginBottom: 34,
             }}
           >
-            Building scalable web applications with React, Node.js, Next.js,
+            Building production SaaS platforms with React, Node.js, TypeScript,
             and cloud-integrated backends.
           </div>
 
@@ -136,8 +136,8 @@ export default function Image() {
             {[
               'React.js',
               'Node.js',
-              'Next.js',
-              'AWS S3',
+              'TypeScript',
+              'AWS',
             ].map((tag) => (
               <div
                 key={tag}
@@ -163,8 +163,8 @@ export default function Image() {
             }}
           >
             {[
-              ['3+', 'Years'],
-              ['2', 'Projects'],
+              ['2+', 'Years'],
+              ['6', 'Projects'],
               ['Full Stack', 'Specialist'],
             ].map(([value, label]) => (
               <div
@@ -214,7 +214,7 @@ export default function Image() {
             src={photoUrl}
             width={420}
             height={630}
-            alt="R. Hariprasath"
+            alt="Hariprasath R"
             style={{
               objectFit: 'cover',
             }}

@@ -26,7 +26,7 @@ const dancing = Dancing_Script({
 });
 
 const description =
-  'Full Stack Developer building scalable web applications with React.js, Node.js, Next.js, Prisma, MySQL, and AWS S3. Currently developing TaskWagon at Ennem Marketing Pvt. Ltd.';
+  'Full Stack Developer building production SaaS platforms with React.js, Node.js, TypeScript, MySQL, and AWS. Currently shipping TaskWagon, CRM, HR, and AI-powered products at Ennem Marketings.';
 
 export const viewport = {
   width: 'device-width',
@@ -37,46 +37,45 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'R. Hariprasath | Full Stack Developer',
-    template: '%s | R. Hariprasath',
+    default: 'Hariprasath R | Full Stack Developer',
+    template: '%s | Hariprasath R',
   },
   description,
   keywords: [
-    'R. Hariprasath',
     'Hariprasath R',
     'Full Stack Developer',
     'React.js',
     'Node.js',
-    'Next.js',
+    'TypeScript',
     'Express.js',
     'Prisma',
     'MySQL',
-    'AWS S3',
+    'AWS',
     'TaskWagon',
-    'Bodinayakanur',
+    'SaaS',
     'Tamil Nadu',
   ],
-  authors: [{ name: 'R. Hariprasath', url: SITE_URL }],
-  creator: 'R. Hariprasath',
+  authors: [{ name: 'Hariprasath R', url: SITE_URL }],
+  creator: 'Hariprasath R',
   openGraph: {
     type: 'website',
     locale: 'en_IN',
     url: SITE_URL,
-    siteName: 'R. Hariprasath',
-    title: 'R. Hariprasath | Full Stack Developer',
+    siteName: 'Hariprasath R',
+    title: 'Hariprasath R | Full Stack Developer',
     description,
     images: [
       {
         url: '/opengraph-image',
         width: 1200,
         height: 630,
-        alt: 'R. Hariprasath | Full Stack Developer Portfolio',
+        alt: 'Hariprasath R | Full Stack Developer Portfolio',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'R. Hariprasath | Full Stack Developer',
+    title: 'Hariprasath R | Full Stack Developer',
     description,
     images: ['/opengraph-image'],
   },
@@ -109,10 +108,16 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Person',
-              name: 'R. Hariprasath',
+              name: 'Hariprasath R',
               url: SITE_URL,
               email: 'hariprasathr003@gmail.com',
+              telephone: '+91-9095407776',
               jobTitle: 'Full Stack Developer',
+              address: {
+                '@type': 'PostalAddress',
+                addressRegion: 'Tamil Nadu',
+                addressCountry: 'IN',
+              },
               sameAs: [
                 'https://github.com/Hariprasathr003',
                 'https://www.linkedin.com/in/hari-prasath-r-a28801246',

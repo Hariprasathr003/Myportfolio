@@ -56,8 +56,8 @@
 
 .photoImg {
   object-fit: cover;
-  object-position: center 20%;
-  transform: scale(1.02);
+  object-position: center 12%;
+  transform: scale(1.18);
 }
 
 .photoOverlay {

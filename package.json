@@ -5,7 +5,7 @@
   "author": {
     "name": "Hari Prasath",
     "email": "hariprasathr003@gmail.com",
-    "url": "http://localhost:3007"
+    "url": "https://hariprasath12-portfolio.vercel.app"
   },
   "scripts": {
     "dev": "next dev -p 3007",

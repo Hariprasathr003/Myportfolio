@@ -178,6 +178,7 @@ export default function VideoIntro() {
       <video
         ref={bgVideoRef}
         src={profile.assets.introVideo}
+        poster={profile.assets.introPoster ?? profile.assets.hero}
         autoPlay muted playsInline
         aria-hidden="true"
         className={styles.bgVideo}
@@ -188,6 +189,7 @@ export default function VideoIntro() {
         ref={videoRef}
         data-testid="intro-video"
         src={profile.assets.introVideo}
+        poster={profile.assets.introPoster ?? profile.assets.hero}
         muted playsInline
         onPlay={() => setPlaying(true)}
         onPause={() => setPlaying(false)}

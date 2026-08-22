@@ -58,7 +58,7 @@ export default function ProjectsSection() {
         })
 
         setSlideIdx(prev => (prev !== activeIdx ? activeIdx : prev))
-        if (counterRef.current) counterRef.current.textContent = `0${activeIdx + 1}`
+        if (counterRef.current) counterRef.current.textContent = String(activeIdx + 1).padStart(2, '0')
         if (progressRef.current && n > 1) {
           gsap.set(progressRef.current, {
             scaleX: progress,
@@ -149,7 +149,7 @@ export default function ProjectsSection() {
           })
         }
 
-        if (counterRef.current) counterRef.current.textContent = `0${activeIdx + 1}`
+        if (counterRef.current) counterRef.current.textContent = String(activeIdx + 1).padStart(2, '0')
       },
     })
 
@@ -169,7 +169,7 @@ export default function ProjectsSection() {
           <div className={styles.counter}>
             <span ref={counterRef} className={styles.cCur}>01</span>
             <span className={styles.cSep}> / </span>
-            <span className={styles.cTot}>0{PROJECTS.length}</span>
+            <span className={styles.cTot}>{String(PROJECTS.length).padStart(2, '0')}</span>
           </div>
         </div>
 
@@ -200,7 +200,7 @@ export default function ProjectsSection() {
                 <div className={styles.slideVignette}      aria-hidden />
               </div>
 
-              <span className={styles.slideNum} aria-hidden>0{i + 1}</span>
+              <span className={styles.slideNum} aria-hidden>{String(i + 1).padStart(2, '0')}</span>
 
               <div
                 ref={el => { contentRefs.current[i] = el }}
@@ -212,17 +212,19 @@ export default function ProjectsSection() {
                   </div>
                   <h2 className={styles.title}>{proj.title}</h2>
                   <p  className={styles.subtitle}>{proj.subtitle}</p>
-                  <a
-                    href={proj.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={styles.liveBtn}
-                  >
-                    <span>Live Demo</span>
-                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden>
-                      <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-                    </svg>
-                  </a>
+                  {proj.link ? (
+                    <a
+                      href={proj.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={styles.liveBtn}
+                    >
+                      <span>Live Site</span>
+                      <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden>
+                        <path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                      </svg>
+                    </a>
+                  ) : null}
                 </div>
 
                 <div className={styles.slideRight}>
